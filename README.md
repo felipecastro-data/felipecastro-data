@@ -5,6 +5,8 @@ I build medallion lakehouses and real-time streaming pipelines on Microsoft Fabr
 
 **Focus:** lakehouse architecture · streaming · CI/CD and IaC for data platforms · data governance and data mesh
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-felipecastro--data-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipecastro-data/) [![DP-700](https://img.shields.io/badge/DP--700-Fabric%20Data%20Engineer-0078D4?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/FelipeCastro-8026/96572499DF943EBC?sharingId=13D660F56C1DFFA3) [![DP-600](https://img.shields.io/badge/DP--600-Fabric%20Analytics%20Engineer-0078D4?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/FelipeCastro-8026/6C5A2F5A8A5864FC?sharingId=13D660F56C1DFFA3) [![PL-300](https://img.shields.io/badge/PL--300-Power%20BI%20Data%20Analyst-0078D4?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/FelipeCastro-8026/F853AABE365874B3?sharingId=13D660F56C1DFFA3)
+
 🛠️ **Top Tech:** Microsoft Fabric | Delta Lake | Spark Structured Streaming | PySpark | Python
 
 ---
@@ -60,7 +62,3 @@ I build medallion lakehouses and real-time streaming pipelines on Microsoft Fabr
 ![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat&logo=Microsoft%20Azure&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
----
-
-💬 *Let's connect and build amazing things with data.* 🔗 [LinkedIn](https://www.linkedin.com/in/felipecastro-data/)
