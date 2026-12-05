@@ -20,7 +20,7 @@ I build medallion lakehouses and real-time streaming pipelines on Microsoft Fabr
   **Impact:** Built a real-time platform that shows Chicago bike-share operations which of 2,079 stations are about to run empty, minutes ahead: a live feed streamed through Eventstream into Eventhouse (p95 2.2 s from poll to query) and Delta, with CDC/SCD2 station history and Activator email alerts. Ran 24/7 for 7 days in prod (19.2M events, 0 % dead-letter, about half of an F64 trial capacity), promoted dev → test → prod by GitHub Actions with OIDC and an approval gate, and guarded by 52 unit tests and a daily data-quality gate.
 
 * **[Fabric Medallion CI/CD with Terraform](https://github.com/felipecastro-data/fabric-medallion-cicd-terraform)** **Tech:** Microsoft Fabric, Terraform, GitHub Actions, Deployment Pipelines, PySpark, Delta Lake.
-  **Impact:** Built a production-grade Medallion lakehouse (1.6M Chicago bike trips + weather) provisioned with Terraform and promoted dev → test → prod by GitHub Actions with OIDC (no secrets) and an approval gate, guarded by 117 unit tests and a 45-check data-quality gate that blocks bad releases.
+  **Impact:** Built a production-grade Medallion lakehouse (12 months of Chicago bike trips + weather: 6.17M raw → 6.01M valid trips) provisioned with Terraform and promoted dev → test → prod by GitHub Actions with OIDC (no secrets) and an approval gate, guarded by 142 unit tests and a 58-check data-quality gate that blocks bad releases.
 
 ### 🏛️ Data Architecture & Data Governance
 
