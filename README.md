@@ -25,7 +25,7 @@ I build medallion lakehouses and real-time streaming pipelines on Microsoft Fabr
 ### 🏛️ Data Architecture & Data Governance
 
 * **[Lakehouse Governance as Code](https://github.com/felipecastro-data/lakehouse-governance-as-code)** **Tech:** Databricks, Unity Catalog, Python, Databricks Asset Bundles, GitHub Actions, Delta Lake, AI/BI Dashboards.
-  **Impact:** Declared Unity Catalog governance as code: YAML policy rendered by a Python engine into idempotent SQL and promoted dev → prod by GitHub Actions with a service principal and an approval gate, enforcing ABAC masking of PII, failing the pipeline on grant drift, honoring GDPR right-to-erasure, and publishing an auditor scorecard (100% owned, classified and PII-masked, 0 drift) guarded by 90 unit tests.
+  **Impact:** Declared Unity Catalog governance as code: YAML policy rendered by a Python engine into idempotent SQL and promoted dev → test → prod by GitHub Actions with a service principal and an approval gate, enforcing ABAC masking of PII, failing the pipeline on grant drift, honoring GDPR right-to-erasure, and publishing an auditor scorecard (100% owned, classified and PII-masked, 0 drift; all 11 tasks green at 1.03M customers / 10.05M orders in 11m 30s) guarded by 95 unit and consistency tests.
 
 * **[Fabric Data Mesh with Purview Governance](https://github.com/felipecastro-data/fabric-domain-architecture-purview-governance)** **Tech:** Microsoft Fabric, Microsoft Purview, OneLake, Terraform, Microsoft Entra ID, GitHub Actions, Python.
   **Impact:** Designed a 3-domain data mesh on Fabric as code: producer and consumer domains publish data products through 12 OneLake shortcuts (485 MB served in place, 0 bytes copied), with least-privilege OneLake security roles enforced at every hop, plus Purview sensitivity labels, endorsement, tags and lineage. Two Terraform stacks deploy through GitHub Actions with OIDC and an approval gate, and a daily compliance check fails on any drift between the tenant and the code.
@@ -33,10 +33,10 @@ I build medallion lakehouses and real-time streaming pipelines on Microsoft Fabr
 ### 🤖 AI & Multi-Agent Systems
 
 * **[Medallion Data Dictionary RAG](https://github.com/felipecastro-data/medallion-data-dictionary-rag-system)** **Tech:** Python, Databricks SQL, MCP, Anthropic API, Voyage AI, ChromaDB, Streamlit.
-**Impact:** Built a RAG chatbot that auto-generates and answers questions about a data dictionary over a Databricks Medallion lakehouse, using a Claude-powered subagent to draft column descriptions and Voyage AI/ChromaDB retrieval to answer natural-language queries via the Anthropic API.
+**Impact:** Built a RAG chatbot that auto-generates and answers questions about a data dictionary over a 38.2M-row Databricks Medallion lakehouse (public TPC-H), using a Claude-powered subagent to draft column descriptions behind human approval and Voyage AI/ChromaDB retrieval: the expected column ranks first for 22 of 26 evaluation questions (85%) and in the top 5 for all 26, with a median answer in 1.86 s at $0.0012 per question.
 
 * **[Self-Healing Data Pipeline](https://github.com/felipecastro-data/self-healing-databricks-pipeline-multi-agent)** **Tech:** Claude Code, MCP, Databricks, PySpark, Python.
-**Impact:** Built a diagnostic multi-agent system for failed Databricks PySpark jobs, chaining log-parser → classifier → patch-proposer subagents to classify each failure and propose a templated fix, with every patch gated behind human approval and logged to a full evidence trail.
+**Impact:** Built a diagnostic multi-agent system for failed Databricks PySpark jobs over 7.5M TPC-H orders, chaining log-parser → classifier → patch-proposer subagents to classify each failure and propose a templated fix, with every patch gated behind human approval: 5 of 6 injected failures fixed and verified by a re-run, median diagnosis 46 s, and the full evidence trail served as Delta tables and an AI/BI dashboard.
 
 ---
 
